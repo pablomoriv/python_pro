@@ -14,6 +14,3 @@ random_number = randint(0, 9999)
 
 # Generating Unique ID
 unique_id = f'{first_name_initials}{last_name_initials}{birth_year_last_two}{random_number}'
-
-# DEBUG: Temporary print to verify sliced values (remove before final commit)
-print(f'[DEBUG] {first_name_initials=}, {last_name_initials=}, {birth_year_last_two=}, {random_number=}, {unique_id=}')
