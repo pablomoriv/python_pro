@@ -20,9 +20,11 @@ Select an option: ''').strip()
             print('\nWithdrawal unsuccessful. Your balance is lower than your withdarawal amount\n')
         else:
             balance -= amount
-            print(f'\nWithdrawal successful. Your new balance is: {balance}\n')
+            print(f'\nWithdrawal successful. Your new balance is: ${balance:.2f}\n')
     elif option == '3':
-        amount = round(float(input('Enter amount : ')), 2)
+        amount = round(float(input('Enter deposit amount : ')), 2)
+        balance += amount
+        print(f'\nDeposit successful. Your new balance is: ${balance:.2f}')
     elif option == '4':
         print('\nThank you for using the ATM. Goodbye!')
         break     
